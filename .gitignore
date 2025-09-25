@@ -1,0 +1,15 @@
+# Ignorar imagens
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Ignorar o diretório 'dados'
+dados/
+
+# Ignorar o diretório 'notebooks' (se você estiver usando)
+notebooks/
+
+# Ignorar o diretório venv
+venv/
